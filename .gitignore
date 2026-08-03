@@ -1,0 +1,17 @@
+# Object files
+*.o
+
+# Executables
+*.out
+*.elf
+*.bin
+
+# Debug
+*.gdb
+
+# Build directories
+build/
+bin/
+
+# macOS
+.DS_Store
